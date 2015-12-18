@@ -1,0 +1,42 @@
+# Programming
+## Algorithm and programming contest
+- [interview bit](https://www.interviewbit.com/)
+- [プログラミングコンテスト攻略のためのアルゴリズムとデータ構造]()
+
+## Python
+- [Dive into Python3](http://www.diveintopython3.net/)
+- [Cython](http://www.amazon.co.jp/Cython-Kurt-W-Smith-ebook/dp/B00SNS9JFI/ref=pd_sim_351_1?ie=UTF8&dpID=51UQgyxZbLL&dpSrc=sims&preST=_AC_UL160_SR122%2C160_&refRID=0Q05B01A6SFCXJKPQKQ5)
+
+## Scala
+- [Atomic Scala](http://www.atomicscala.com/)
+- [Scala関数型デザイン&プログラミング ―Scalazコントリビューターによる関数型徹底ガイド](http://www.amazon.co.jp/Scala-Scalaz-Paul-Chiusano-ebook/dp/B00WM54V5Q/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=)
+
+
+## Functional programming
+- Edx functional programming
+- Reactive programming
+
+
+## C/C++
+
+## Ruby
+
+## PHP
+
+## JavaScript
+
+## Java
+- Effective Java
+
+# Database
+## DB reading list
+- [RedBook]()
+- [Reynold db reading list]()
+
+# Hadoop Stack
+## Spark
+
+
+
+
+# Machine learning
