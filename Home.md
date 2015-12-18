@@ -2,8 +2,8 @@
 ## Algorithm and programming contest
 - [interview bit](https://www.interviewbit.com/)
 - [プログラミングコンテスト攻略のためのアルゴリズムとデータ構造]()
-- [入り口から始めるアルゴリズム入門](http://www.amazon.co.jp/gp/product/4320121678)
-- []
+- [入口から始めるアルゴリズム入門](http://www.amazon.co.jp/gp/product/4320121678)
+- [出口から始めるアルゴリズム入門](http://www.amazon.co.jp/dp/4320121686)
 
 ## Python
 - [Dive into Python3](http://www.diveintopython3.net/)
@@ -38,10 +38,9 @@
 # Database
 ## DB reading list
 - [Readings in Database Systems](http://www.redbook.io/pdf/redbook-5th-edition.pdf)
-- [Reynold db reading list]()
+- [Reynold db reading list](https://github.com/rxin/db-readings)
 
 # Hadoop Stack
-# Hadoop
 ## Hadoop
 ## Spark
 
