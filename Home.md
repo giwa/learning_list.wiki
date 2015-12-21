@@ -8,13 +8,13 @@
 
 ## Python
 - [Dive into Python3](http://www.diveintopython3.net/)
-- [Cython](http://www.amazon.co.jp/Cython-Kurt-W-Smith-ebook/dp/B00SNS9JFI/ref=pd_sim_351_1?ie=UTF8&dpID=51UQgyxZbLL&dpSrc=sims&preST=_AC_UL160_SR122%2C160_&refRID=0Q05B01A6SFCXJKPQKQ5)
+- [Cython](http://www.amazon.co.jp/Cython-Kurt-W-Smith-ebook/dp/B00SNS9JFI)
 - [scipy lectures](http://www.scipy-lectures.org/)
 - [Python Pocket Reference]()
 
 ## Scala
 - [Atomic Scala](http://www.atomicscala.com/)
-- [Scala関数型デザイン&プログラミング ―Scalazコントリビューターによる関数型徹底ガイド](http://www.amazon.co.jp/Scala-Scalaz-Paul-Chiusano-ebook/dp/B00WM54V5Q/ref=tmm_kin_swatch_0?_encoding=UTF8&qid=&sr=)
+- [Scala関数型デザイン&プログラミング ―Scalazコントリビューターによる関数型徹底ガイド](http://www.amazon.co.jp/Scala-Scalaz-Paul-Chiusano-ebook/dp/B00WM54V5Q)
 
 
 ## Functional programming
@@ -22,6 +22,11 @@
 
 ## Reactive Programming
 - [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
+
+
+## Design Pattern
+- [Design Patterns: Elements of Reusable Object-Oriented Software]()
+
 
 ## C/C++
 
