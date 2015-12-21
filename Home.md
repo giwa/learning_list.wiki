@@ -41,6 +41,8 @@
 - [Reynold db reading list](https://github.com/rxin/db-readings)
 
 # Hadoop Stack
+- [0x0fff.com](http://0x0fff.com/)
+
 ## Hadoop
 ## Spark
 - [Spark internal](https://github.com/JerryLead/SparkInternals/tree/master/markdown/english)
