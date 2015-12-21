@@ -40,7 +40,7 @@
 ## DB reading list
 - [Readings in Database Systems](http://www.redbook.io/pdf/redbook-5th-edition.pdf)
 - [Reynold db reading list](https://github.com/rxin/db-readings)
-
+- [Introduction to Database in Stanford](https://lagunita.stanford.edu/courses/DB/RDB/SelfPaced/about)
 # Hadoop Stack
 - [0x0fff.com](http://0x0fff.com/)
 
