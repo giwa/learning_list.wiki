@@ -18,7 +18,7 @@
 
 
 ## Functional programming
-- Edx functional programming
+- [introduction functional programming](https://www.edx.org/course/introduction-functional-programming-delftx-fp101x-0)
 
 ## Reactive Programming
 - [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
