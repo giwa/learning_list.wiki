@@ -47,6 +47,8 @@
 - [Reynold db reading list](https://github.com/rxin/db-readings)
 - [Introduction to Database in Stanford](https://lagunita.stanford.edu/courses/DB/RDB/SelfPaced/about)
 
+## CS Lecture
+- [CS262 at UCB](https://www.cs.berkeley.edu/~brewer/cs262/)
 
 # Hadoop Stack
 - [0x0fff.com](http://0x0fff.com/)
