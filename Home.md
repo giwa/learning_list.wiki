@@ -51,3 +51,4 @@
 
 # Machine learning
 - [技評: 機械学習 はじめよう](http://gihyo.jp/dev/serial/01/machine-learning)
+- [MLP series](http://www.kspub.co.jp/book/series/S043.html)
