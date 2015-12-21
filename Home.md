@@ -4,6 +4,7 @@
 - [プログラミングコンテスト攻略のためのアルゴリズムとデータ構造]()
 - [入口から始めるアルゴリズム入門](http://www.amazon.co.jp/gp/product/4320121678)
 - [出口から始めるアルゴリズム入門](http://www.amazon.co.jp/dp/4320121686)
+- [オンラインアルゴリズムとストリームアルゴリズム](http://www.amazon.co.jp/dp/4320121716)
 
 ## Python
 - [Dive into Python3](http://www.diveintopython3.net/)
